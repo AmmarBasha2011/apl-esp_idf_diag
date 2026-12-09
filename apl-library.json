@@ -1,20 +1,20 @@
 {
-  "name": "esp_idf_diag",
-  "package": "esp-idf-diag",
-  "version": "1.0.0",
-  "title": "مكتبة esp_idf_diag — مكتبة esp_idf_diag للغة APL للغة APL",
-  "description": "مكتبة esp_idf_diag للغة APL. كلمات عربية للغة APL تلف حزمة esp_idf_diag.",
-  "entry": "esp_idf_diag_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "esp-idf-diag"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "esp_idf_diag"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-esp_idf_diag"
+ "name": "esp_idf_diag",
+ "package": "esp-idf-diag",
+ "version": "1.0.0",
+ "title": "مكتبة esp_idf_diag للغة APL",
+ "description": "مكتبة esp_idf_diag للغة APL. كلمات عربية للغة APL تلف حزمة esp_idf_diag.",
+ "entry": "esp_idf_diag_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "esp-idf-diag"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "esp_idf_diag"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-esp_idf_diag"
 }
